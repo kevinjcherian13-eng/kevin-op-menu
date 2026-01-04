@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Paramount Restaurant | Menu</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1 id="title">🍴 Paramount Restaurant</h1>
+  <p id="subtitle">Delicious Food • Great Taste • Kerala</p>
+</header>
+
+<!-- LANGUAGE TOGGLE -->
+<div class="lang-switch">
+  <button onclick="setLanguage('en')">English</button>
+  <button onclick="setLanguage('ml')">മലയാളം</button>
+</div>
+
+<!-- CATEGORY NAV -->
+<nav>
+  <button onclick="showCategory('starters')">Starters</button>
+  <button onclick="showCategory('main')">Main Course</button>
+  <button onclick="showCategory('drinks')">Drinks</button>
+  <button onclick="showCategory('desserts')">Desserts</button>
+</nav>
+
+<!-- MENU -->
+<section id="starters" class="menu-section">
+  <h2 id="startersTitle">Starters</h2>
+  <div class="item"><span id="s1">Chicken 65</span><span>₹180</span></div>
+  <div class="item"><span id="s2">Gobi Manchurian</span><span>₹140</span></div>
+  <div class="item"><span id="s3">Paneer Tikka</span><span>₹190</span></div>
+</section>
+
+<section id="main" class="menu-section hidden">
+  <h2 id="mainTitle">Main Course</h2>
+  <div class="item"><span id="m1">Chicken Biriyani</span><span>₹220</span></div>
+  <div class="item"><span id="m2">Veg Fried Rice</span><span>₹160</span></div>
+  <div class="item"><span id="m3">Butter Chicken</span><span>₹240</span></div>
+</section>
+
+<section id="drinks" class="menu-section hidden">
+  <h2 id="drinksTitle">Drinks</h2>
+  <div class="item"><span id="d1">Fresh Lime</span><span>₹60</span></div>
+  <div class="item"><span id="d2">Cold Coffee</span><span>₹90</span></div>
+  <div class="item"><span id="d3">Soft Drinks</span><span>₹50</span></div>
+</section>
+
+<section id="desserts" class="menu-section hidden">
+  <h2 id="dessertTitle">Desserts</h2>
+  <div class="item"><span id="ds1">Gulab Jamun</span><span>₹70</span></div>
+  <div class="item"><span id="ds2">Ice Cream</span><span>₹80</span></div>
+  <div class="item"><span id="ds3">Fruit Salad</span><span>₹90</span></div>
+</section>
+
+<!-- WHATSAPP ORDER BUTTON -->
+<a href="https://wa.me/917012514843?text=Hello%20I%20want%20to%20order%20food"
+   class="whatsapp-btn" target="_blank">
+  Order on WhatsApp
+</a>
+
+<!-- QR CODE -->
+<div class="qr-section">
+  <h3>📱 Scan QR for Menu</h3>
+  <img
+    src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://example.com"
+    alt="QR Code Menu">
+</div>
+
+<footer>
+  <p>📞 +91 7012514843 | 📍 Kerala, India</p>
+  <p>Created by <strong>Kevin J Cherian</strong></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
